@@ -1,0 +1,25 @@
+.c2 {
+  color: brown;
+  background-color: rgb(75, 143, 244);
+  border-radius: 50px;
+}
+
+a img {
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+}
+
+a img:hover {
+  transition: all 0.3s ease;
+  border-radius: 50%;
+  width: 250px;
+  height: 250px;
+}
+
+.container {
+  width: 400px;
+  margin: 60px auto;
+  text-align: center;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
