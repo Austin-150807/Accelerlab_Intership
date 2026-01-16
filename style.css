@@ -1,6 +1,6 @@
 .c2 {
-  color: brown;
-  background-color: rgb(75, 143, 244);
+  color: #ff69b4;
+  background-color: #00e8f8;
   border-radius: 50px;
 }
 
@@ -11,15 +11,28 @@ a img {
 }
 
 a img:hover {
-  transition: all 0.3s ease;
+  transition: all 0.5s ease;
   border-radius: 50%;
   width: 250px;
   height: 250px;
 }
 
 .container {
-  width: 400px;
-  margin: 60px auto;
+  width: 550px;
+  margin: 100px auto;
   text-align: center;
-  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+  box-shadow: 6px 10px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 40px;
+  background-color: rgb(255, 235, 198);
+}
+
+.c3 {
+  background-color: rgb(241, 241, 203);
+}
+
+table,
+th,
+td {
+  border: 1px solid black;
+  border-collapse: collapse;
 }
